@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flowers</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+    <div class="page-header">
+        <h1>Flowers with Love</h1>
+        <p>Цветы на любой вкус и кошелек</p>
+    </div>
+    
+    <div class="cards-grid" id="cardsGrid"></div>
+	
+
+    <div id="flowerModal" class="modal">
+        <div class="modal-content">
+            <img class="modal-img" id="modalImg" src="" alt="Цветок">
+            <div class="modal-body">
+                <h2 class="modal-title" id="modalTitle"></h2>
+                <div class="modal-full-text" id="modalExtra"></div>
+                <button class="close-modal" onclick="closeModal()">Закрыть</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f4f6fa;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    padding: 2rem 1.5rem;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.page-header {
+    margin-bottom: 2.5rem;
+    text-align: center;
+}
+
+.page-header h1 {
+    font-size: 2.2rem;
+    color: #91048a;
+    margin-bottom: 0.5rem;
+}
+
+.page-header p {
+    color: #666;
+    font-size: 1rem;
+}
+
+/* Сетка — адаптивная */
+.cards-grid {
+    display: grid;
+    gap: 1.8rem;
+    grid-template-columns: 1fr;
+}
+
+/* Планшет — 2 карточки */
+@media (min-width: 640px) {
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Компьютер — 3 карточки */
+@media (min-width: 1024px) {
+    .cards-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Карточка */
+.card {
+    background: white;
+    border-radius: 1.5rem;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.card-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    background: #d9e2e8;
+}
+
+.card-content {
+    padding: 1.2rem;
+}
+
+.card-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: #1a2c3e;
+}
+
+.card-description {
+    font-size: 0.9rem;
+    color: #5a6e7c;
+    margin-bottom: 1rem;
+    line-height: 1.4;
+}
+
+
+.btn-details {
+    background: #c045af;
+    border: none;
+    padding: 0.5rem 1.2rem;
+    border-radius: 2rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-details:hover {
+    background: #5c1f54;
+}
+
+/* Модальное окно */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-content {
+    background: white;
+    max-width: 500px;
+    width: 90%;
+    border-radius: 1.5rem;
+    overflow: hidden;
+}
+
+.modal-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.modal-body {
+    padding: 1.5rem;
+}
+
+.modal-title {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: #1a2c3e;
+}
+
+.modal-desc {
+    color: #5a6e7c;
+    margin-bottom: 1rem;
+}
+
+.modal-full-text {
+    background: #f0f4f8;
+    padding: 1rem;
+    border-radius: 1rem;
+    margin: 1rem 0;
+    font-size: 0.9rem;
+    border-left: 3px solid #692c7a;
+}
+
+.close-modal {
+    background: #c045af;
+    border: none;
+    color: white;
+    padding: 0.6rem;
+    width: 100%;
+    border-radius: 2rem;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.close-modal:hover {
+    background: #5c1f54;
+}
